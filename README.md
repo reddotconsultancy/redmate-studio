@@ -16,6 +16,20 @@ Open **[Releases](../../releases/latest)** and download `Redmate-by-Red-Dot-Cons
 4. Setting up your brand is optional: skip straight to the chat and send your logo, posts you like and photos there,
    any time.
 
+Already have an older version? Close Redmate, then install the new one over it. Your brand, posts and photos stay.
+From 1.1.0 on, new versions arrive by themselves.
+
+## Connect your accounts
+
+1. **Instagram and Facebook:** Connections, Instagram and Facebook, paste your Meta access token, Save. Redmate finds
+   your Instagram account and your Facebook Page from it. Your Instagram must be a professional account linked to the Page.
+   The token needs: `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement` and
+   `pages_manage_posts`.
+2. **LinkedIn (optional):** Connections, LinkedIn, How to get the keys.
+
+Nothing is posted without your yes. Approved posts go out at their times, also while Redmate is closed (the computer has
+to be on).
+
 Windows 10 or 11, 64 bit, about 6 GB free.
 
 Made by Red Dot Consultancy.
