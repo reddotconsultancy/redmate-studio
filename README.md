@@ -26,10 +26,19 @@ From 1.1.0 on, new versions arrive by themselves.
    The token needs: `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement` and
    `pages_manage_posts`.
 2. **LinkedIn (optional):** Connections, LinkedIn, How to get the keys.
+3. **Telegram (optional):** Connections, Get set up, Telegram. The same chat on your phone, and every finished post there
+   with Approve buttons.
+4. **Gemini (optional):** Connections, Get set up, Sign in to Gemini, for pictures of scenes you have no photo of.
 
 Nothing is posted without your yes. Approved posts go out at their times, also while Redmate is closed (the computer has
 to be on).
 
-Windows 10 or 11, 64 bit, about 6 GB free.
+## Reels in your own voice
+
+Create, Style, Voices, **Clone your own voice**. Redmate sets up Voice Studio on your computer once (about 5 GB), then
+asks for 30 seconds to 2 minutes of your voice, clean, with no music. After a few minutes press Use, and every new reel
+speaks in it. Or pick one of the standard voices there.
+
+Windows 10 or 11, 64 bit, about 6 GB free (about 12 GB with your own voice).
 
 Made by Red Dot Consultancy.
